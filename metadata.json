@@ -1,0 +1,6 @@
+{
+  "name": "บวร-ใจ: ระบบดูแลผู้ป่วยระยะสุดท้าย รพ.สต.บ้านต้าย",
+  "description": "การพัฒนารูปแบบการดูแลผู้ป่วยระยะสุดท้ายแบบองค์รวมด้วยพลังบ้าน วัด โรงเรียน รพ.สต. และชุมชน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
